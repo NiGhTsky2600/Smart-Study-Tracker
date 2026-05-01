@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center"
+    android:background="@android:color/system_accent1_700">
+
+    <TextView
+        android:id="@+id/appTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Smart Study Tracker"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/system_accent2_300"
+        android:layout_marginBottom="32dp" />
+
+    <EditText
+        android:id="@+id/subjectInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter subject"
+        android:background="@android:drawable/edit_text"
+        android:padding="12dp"
+        android:textSize="16sp"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:id="@+id/timerText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="00:00:00"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="24dp" />
+
+    <Button
+        android:id="@+id/startStopButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Start Studying"
+        android:layout_marginBottom="12dp"
+        android:backgroundTint="@android:color/system_accent1_600"
+        android:textColor="@android:color/white" />
+
+    <Button
+        android:id="@+id/resetButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Reset"
+        android:layout_marginBottom="12dp"
+        android:backgroundTint="@android:color/system_error_800"
+        android:textColor="@android:color/white" />
+
+    <Button
+        android:id="@+id/saveButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Save Session"
+        android:layout_marginBottom="12dp"
+        android:backgroundTint="@android:color/system_accent1_600"
+        android:textColor="@android:color/white" />
+
+
+    <Button
+        android:id="@+id/viewSessionsButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="View Saved Sessions"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="@android:color/system_accent1_500"
+        android:textColor="@android:color/white" />
+
+</LinearLayout>
